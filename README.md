@@ -1,4 +1,4 @@
-🐍 Pygame Snake Game
+# 🐍 Pygame Snake Game
 
 A simple and interactive Snake Game built with Python and Pygame.
 
